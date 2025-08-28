@@ -1,2 +1,12 @@
 Opciones: 
-Inicio | Planes | Quiénes Somos | Contacto | Login/Registrarse
+***
+
+|Inicio
+***
+ | Planes 
+***
+| Quiénes Somos
+***
+ | Contacto 
+***
+| Login/Registrarse
